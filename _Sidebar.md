@@ -1,1 +1,1 @@
-Get Started 开始
+Get Started (开始)
